@@ -20,6 +20,7 @@ export const NavigationItems = [
     icon: GitBranch,
     subItems: [
       { name: "Workflow Modeling", href: "/process-design/modeling" },
+      { name: "Process Automation", href: "/process-design/automation" },
       { name: "Process Templates", href: "/process-design/templates" },
     ],
   },

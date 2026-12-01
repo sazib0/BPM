@@ -16,6 +16,7 @@ interface UserProfileProps {
 
 export function UserProfile({ isCollapsed }: UserProfileProps) {
   const handleLogout = () => {
+    // Add logout logic here
     console.log("Logging out...");
   };
 

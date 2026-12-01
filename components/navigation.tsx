@@ -44,6 +44,12 @@ export default function Navigation() {
                 pathname === item.href && "bg-accent text-accent-foreground",
                 !isCollapsed && item.subItems && "justify-between"
               )}
+              onClick={(e) => {
+                if (item.subItems) {
+                  e.preventDefault();
+                  toggleMenu(item.name);
+                }
+              }}
             >
               <div className="flex items-center gap-x-3">
                 <item.icon className="h-4 w-4" />
